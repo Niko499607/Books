@@ -1,17 +1,17 @@
-@font-face{font-family:'Liberation Serif';src:url('../fonts/serif-r.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
-@font-face{font-family:'Liberation Serif';src:url('../fonts/serif-b.woff') format('woff');font-weight:700;font-style:normal;font-display:block}
-@font-face{font-family:'Liberation Serif';src:url('../fonts/serif-i.woff') format('woff');font-weight:400;font-style:italic;font-display:block}
-@font-face{font-family:'Liberation Serif';src:url('../fonts/serif-bi.woff') format('woff');font-weight:700;font-style:italic;font-display:block}
-@font-face{font-family:'Liberation Sans';src:url('../fonts/sans-r.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
-@font-face{font-family:'Liberation Sans';src:url('../fonts/sans-b.woff') format('woff');font-weight:700;font-style:normal;font-display:block}
-@font-face{font-family:'Liberation Sans';src:url('../fonts/sans-i.woff') format('woff');font-weight:400;font-style:italic;font-display:block}
-@font-face{font-family:'Liberation Sans';src:url('../fonts/sans-bi.woff') format('woff');font-weight:700;font-style:italic;font-display:block}
-@font-face{font-family:'Liberation Mono';src:url('../fonts/mono-r.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
-@font-face{font-family:'Liberation Mono';src:url('../fonts/mono-b.woff') format('woff');font-weight:700;font-style:normal;font-display:block}
-@font-face{font-family:'Liberation Mono';src:url('../fonts/mono-i.woff') format('woff');font-weight:400;font-style:italic;font-display:block}
-@font-face{font-family:'Liberation Mono';src:url('../fonts/mono-bi.woff') format('woff');font-weight:700;font-style:italic;font-display:block}
-@font-face{font-family:'DejaVu Serif';src:url('../fonts/dvserif-r.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
-@font-face{font-family:'DejaVu Serif';src:url('../fonts/dvserif-b.woff') format('woff');font-weight:700;font-style:normal;font-display:block}
-@font-face{font-family:'DejaVu Serif';src:url('../fonts/dvserif-i.woff') format('woff');font-weight:400;font-style:italic;font-display:block}
-@font-face{font-family:'DejaVu Serif';src:url('../fonts/dvserif-bi.woff') format('woff');font-weight:700;font-style:italic;font-display:block}
-@font-face{font-family:'FolioSym';src:url('../fonts/symbols.woff') format('woff');font-display:block}
+@font-face{font-family:'Liberation Serif';src:url('serif-r.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Liberation Serif';src:url('serif-b.woff') format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Liberation Serif';src:url('serif-i.woff') format('woff');font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:'Liberation Serif';src:url('serif-bi.woff') format('woff');font-weight:700;font-style:italic;font-display:block}
+@font-face{font-family:'Liberation Sans';src:url('sans-r.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Liberation Sans';src:url('sans-b.woff') format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Liberation Sans';src:url('sans-i.woff') format('woff');font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:'Liberation Sans';src:url('sans-bi.woff') format('woff');font-weight:700;font-style:italic;font-display:block}
+@font-face{font-family:'Liberation Mono';src:url('mono-r.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Liberation Mono';src:url('mono-b.woff') format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Liberation Mono';src:url('mono-i.woff') format('woff');font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:'Liberation Mono';src:url('mono-bi.woff') format('woff');font-weight:700;font-style:italic;font-display:block}
+@font-face{font-family:'DejaVu Serif';src:url('dvserif-r.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'DejaVu Serif';src:url('dvserif-b.woff') format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'DejaVu Serif';src:url('dvserif-i.woff') format('woff');font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:'DejaVu Serif';src:url('dvserif-bi.woff') format('woff');font-weight:700;font-style:italic;font-display:block}
+@font-face{font-family:'FolioSym';src:url('symbols.woff') format('woff');font-display:block}
