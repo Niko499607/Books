@@ -1,0 +1,5 @@
+Third-party components bundled with Folio:
+- JSZip 3.10.1 (MIT) - https://github.com/Stuk/jszip - used to build EPUB files and backups.
+- Liberation Serif / Sans / Mono (SIL Open Font License 1.1) - https://github.com/liberationfonts/liberation-fonts
+- DejaVu Serif and DejaVu Sans symbols (Bitstream Vera / DejaVu free license) - https://dejavu-fonts.github.io
+Fonts were subset (Latin, Cyrillic, punctuation, symbols) to reduce size.

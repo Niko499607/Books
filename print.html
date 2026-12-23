@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folio — PDF</title><link rel="stylesheet" href="css/fonts.css">
+<style id="pg"></style><style id="bkcss"></style>
+<style>
+body{margin:0;background:#555;font-family:system-ui,sans-serif}
+#tb{position:sticky;top:0;z-index:5;background:#15171c;color:#eee;padding:10px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px}
+#tb button{background:#e0b04a;border:0;border-radius:8px;padding:9px 16px;font-weight:600;font-size:14px;cursor:pointer}
+#tb span{opacity:.8;max-width:640px;line-height:1.4}
+#doc{padding:16px 0}
+.cv,.sec{width:var(--pw);margin:0 auto 14px;background:var(--paper);color:var(--ink);box-shadow:0 2px 14px rgba(0,0,0,.5);box-sizing:border-box}
+.sec{padding:var(--mt) var(--ms) var(--mb)}.cv{padding:0;height:var(--ph);overflow:hidden}.cv img{display:block;width:100%;height:100%;object-fit:cover}
+.sec{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{#tb{display:none}body{background:none}#doc{padding:0}.cv,.sec{width:auto;margin:0;box-shadow:none;background:none}.sec{padding:0;break-before:page}.cv{height:auto;break-after:page;page:cover}.cv img{width:var(--pw);height:var(--ph)}.sec.first:first-child{break-before:auto}.sec.nonum{page:nonum}}
+</style></head><body>
+<div id="tb"><button id="go">Save as PDF / Print</button><span id="msg">Preparing pages…</span></div>
+<div id="doc"></div>
+<script src="js/util.js"></script><script src="js/db.js"></script><script src="js/bookcss.js"></script><script src="js/print.js"></script>
+</body></html>
